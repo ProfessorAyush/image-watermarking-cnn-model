@@ -1,0 +1,13 @@
+// Watermarking Process
+digraph {
+	A [label="Cover Image"]
+	B [label="Watermark Image"]
+	C [label="Dual-Input U-Net Model"]
+	D [label="Watermarked Image"]
+	E [label="Extracted Watermark"]
+	A -> C [label=Input]
+	B -> C [label=Input]
+	C -> D [label=Output]
+	D -> C [label=Input]
+	C -> E [label=Output]
+}
